@@ -1,0 +1,2 @@
+import { default as _d, MarkdownAsync as _e0, MarkdownHooks as _e1, defaultUrlTransform as _e2 } from "../../src/index.lil";
+export JsValue _n = JS.array(_d, _e0, _e1, _e2);

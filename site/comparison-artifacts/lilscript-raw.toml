@@ -1,6 +1,14 @@
 # Compiler-owned delivery; no JavaScript post-minifier or export rewriting.
 [policy]
 version = 3
+
+[policy.tactics]
+# Permit one-time constant-table decoding for smaller downloads.
+# Runtime reads must not acquire recurring reconstruction work.
+startup-reconstruction = "on"
+recurring-reconstruction = "off"
+string-array-packing = "off"
+
 [javascript]
 # Plain-data reads must not run getters; disable for effectful accessor integrations.
 assume_pure_property_reads = true
@@ -28,13 +36,15 @@ pool_strings = true
 development = false
 BROWSER = false
 
+[policy.resources]
+logical_work = 2000000000
 
+[execution]
+jobs = 1
 
 [delivery]
 mode = "single"
 host_modules = "embed"
 entry_names = "index.mjs"
 [delivery.entries]
-index = "/home/azureuser/lilscript-rebuild-reports/2026-10-03-site-refresh/ports/react-markdownlil/src/index.lil"
-[execution]
-jobs = 1
+index = "../../src/index.lil"

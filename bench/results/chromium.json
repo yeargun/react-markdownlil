@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "runtime": "Chromium 151.0.7922.34 (headless)",
-  "measuredAt": "2026-10-04T10:05:22.350Z",
+  "measuredAt": "2026-11-28T12:27:02.485Z",
   "machine": {
-    "cpu": "AMD EPYC 7763 64-Core Processor",
-    "logicalCpus": 8
+    "cpu": "Apple M3 Pro",
+    "logicalCpus": 12
   },
-  "method": "Each lane runs in its own fresh browser context; lanes are interleaved and the order rotates every round (7 rounds, 1000 ms of samples per document). A sample is a batch of renderToString calls sized to about 25 ms; a round reports the median sample. Cold start is 25 fresh contexts per lane: evaluating the already-downloaded package and rendering the chat document once. Every lane must produce byte-identical HTML for every document before anything is timed.",
+  "method": "Each lane runs in its own fresh browser context; lanes are interleaved and the order rotates every round (3 rounds, 300 ms of samples per document). A sample is a batch of renderToString calls sized to about 25 ms; a round reports the median sample. Cold start is 9 fresh contexts per lane: evaluating the already-downloaded package and rendering the chat document once. Every lane must produce byte-identical HTML for every document before anything is timed.",
   "lanes": {
     "original-browser": {
       "side": "original",
@@ -59,188 +59,188 @@
   "steady": {
     "original-browser": {
       "chat": {
-        "median": 0.7750000009934107,
-        "min": 0.758333332836628,
-        "max": 0.8090909069234674,
-        "runs": 7
+        "median": 0.3583333334989018,
+        "min": 0.35277777827448314,
+        "max": 0.3611111111111111,
+        "runs": 3
       },
       "readme": {
-        "median": 16.799999982118607,
-        "min": 16.5,
-        "max": 18,
-        "runs": 7
+        "median": 9.950000002980232,
+        "min": 8.649999998509884,
+        "max": 10,
+        "runs": 3
       },
       "large": {
-        "median": 186,
-        "min": 173.95000000298023,
-        "max": 195.25000001490116,
-        "runs": 7
+        "median": 95.1000000089407,
+        "min": 88.75,
+        "max": 96.8999999910593,
+        "runs": 3
       },
       "gfm": {
-        "median": 15.75,
-        "min": 14.650000005960464,
-        "max": 16.400000005960464,
-        "runs": 7
+        "median": 7.333333333333333,
+        "min": 7.099999999006589,
+        "max": 7.81666666517655,
+        "runs": 3
       },
       "math": {
-        "median": 17,
-        "min": 16.650000005960464,
-        "max": 17.299999982118607,
-        "runs": 7
+        "median": 6.566666667660077,
+        "min": 6.333333333333333,
+        "max": 6.699999998013179,
+        "runs": 3
       }
     },
     "lil-browser": {
       "chat": {
-        "median": 0.6307692321447226,
-        "min": 0.6153846153846154,
-        "max": 0.7083333333333334,
-        "runs": 7
+        "median": 0.29473684218369034,
+        "min": 0.29473684218369034,
+        "max": 0.30526315773788254,
+        "runs": 3
       },
       "readme": {
-        "median": 15.100000023841858,
-        "min": 14.599999994039536,
-        "max": 17.099999994039536,
-        "runs": 7
+        "median": 7.750000002483526,
+        "min": 7.75,
+        "max": 7.84999999900659,
+        "runs": 3
       },
       "large": {
-        "median": 151.19999998807907,
-        "min": 149.5,
-        "max": 168.75,
-        "runs": 7
+        "median": 79.85000000149012,
+        "min": 79.50000000745058,
+        "max": 81.30000000447035,
+        "runs": 3
       },
       "gfm": {
-        "median": 13.650000005960464,
-        "min": 13,
-        "max": 14.099999994039536,
-        "runs": 7
+        "median": 6.300000000745058,
+        "min": 6.300000000745058,
+        "max": 6.366666667163372,
+        "runs": 3
       },
       "math": {
-        "median": 12.774999998509884,
-        "min": 12.649999991059303,
-        "max": 13.099999994039536,
-        "runs": 7
+        "median": 4.900000002235174,
+        "min": 4.900000002235174,
+        "max": 5.283333331346512,
+        "runs": 3
       }
     },
     "original-portable": {
       "chat": {
-        "median": 0.7583333340783913,
-        "min": 0.75,
-        "max": 0.7833333338300387,
-        "runs": 7
+        "median": 0.3555555554727713,
+        "min": 0.35555555505885017,
+        "max": 0.3611111111111111,
+        "runs": 3
       },
       "readme": {
-        "median": 17.5,
-        "min": 16.5,
-        "max": 18,
-        "runs": 7
+        "median": 8.649999998509884,
+        "min": 8.600000001490116,
+        "max": 10.149999998509884,
+        "runs": 3
       },
       "large": {
-        "median": 177.65000000596046,
-        "min": 174.30000001192093,
-        "max": 181.8500000089407,
-        "runs": 7
+        "median": 88.39999999850988,
+        "min": 87.24999999254942,
+        "max": 97.29999999701977,
+        "runs": 3
       },
       "gfm": {
-        "median": 15.700000002980232,
-        "min": 14.950000002980232,
-        "max": 16.149999991059303,
-        "runs": 7
+        "median": 7.099999999006589,
+        "min": 7.066666667660077,
+        "max": 7.700000000496706,
+        "runs": 3
       },
       "math": {
-        "median": 16.80000001192093,
-        "min": 16.599999994039536,
-        "max": 19.350000008940697,
-        "runs": 7
+        "median": 6.800000001986821,
+        "min": 6.766666665673256,
+        "max": 6.833333333333333,
+        "runs": 3
       }
     },
     "lil-portable": {
       "chat": {
-        "median": 0.6230769249109122,
-        "min": 0.607692308150805,
-        "max": 0.6708333330849806,
-        "runs": 7
+        "median": 0.29736842097420446,
+        "min": 0.2947368417915545,
+        "max": 0.3055555555555556,
+        "runs": 3
       },
       "readme": {
-        "median": 15.049999997019768,
-        "min": 14.599999994039536,
-        "max": 18.099999994039536,
-        "runs": 7
+        "median": 7.616666667163372,
+        "min": 7.600000001490116,
+        "max": 7.616666667163372,
+        "runs": 3
       },
       "large": {
-        "median": 153.7999999821186,
-        "min": 150.19999998807907,
-        "max": 160.75,
-        "runs": 7
+        "median": 79.89999999850988,
+        "min": 79.34999999403954,
+        "max": 84.14999999850988,
+        "runs": 3
       },
       "gfm": {
-        "median": 13.25,
-        "min": 12.074999995529652,
-        "max": 13.549999997019768,
-        "runs": 7
+        "median": 6.525000000372529,
+        "min": 6.25,
+        "max": 6.625000001862645,
+        "runs": 3
       },
       "math": {
-        "median": 12.700000017881393,
-        "min": 12.62500000745058,
-        "max": 13.399999998509884,
-        "runs": 7
+        "median": 4.975000001490116,
+        "min": 4.75,
+        "max": 5,
+        "runs": 3
       }
     }
   },
   "cold": {
     "original-browser": {
       "importMs": {
-        "median": 10.5,
-        "min": 10.200000017881393,
-        "max": 11.900000005960464,
-        "runs": 25
+        "median": 4.800000011920929,
+        "min": 4.799999997019768,
+        "max": 5.799999997019768,
+        "runs": 9
       },
       "firstRenderMs": {
-        "median": 19.700000017881393,
-        "min": 19,
-        "max": 22.5,
-        "runs": 25
+        "median": 7.700000002980232,
+        "min": 7.199999988079071,
+        "max": 7.899999991059303,
+        "runs": 9
       }
     },
     "lil-browser": {
       "importMs": {
-        "median": 8.900000005960464,
-        "min": 8.699999988079071,
-        "max": 10.599999994039536,
-        "runs": 25
+        "median": 4,
+        "min": 3.7999999970197678,
+        "max": 4.200000002980232,
+        "runs": 9
       },
       "firstRenderMs": {
-        "median": 20.5,
-        "min": 17.19999998807907,
-        "max": 23.200000017881393,
-        "runs": 25
+        "median": 8,
+        "min": 7.700000002980232,
+        "max": 8.399999991059303,
+        "runs": 9
       }
     },
     "original-portable": {
       "importMs": {
-        "median": 12.099999994039536,
-        "min": 11.699999988079071,
-        "max": 12.800000011920929,
-        "runs": 25
+        "median": 5.5,
+        "min": 5.299999997019768,
+        "max": 7.200000002980232,
+        "runs": 9
       },
       "firstRenderMs": {
-        "median": 19.299999982118607,
-        "min": 15.900000005960464,
-        "max": 20,
-        "runs": 25
+        "median": 7.5999999940395355,
+        "min": 7.4000000059604645,
+        "max": 8.299999997019768,
+        "runs": 9
       }
     },
     "lil-portable": {
       "importMs": {
-        "median": 10.699999988079071,
-        "min": 10.099999994039536,
-        "max": 12,
-        "runs": 25
+        "median": 4.700000002980232,
+        "min": 4.5,
+        "max": 5.200000002980232,
+        "runs": 9
       },
       "firstRenderMs": {
-        "median": 17.900000005960464,
-        "min": 16.5,
-        "max": 23.099999994039536,
-        "runs": 25
+        "median": 7.899999991059303,
+        "min": 7.5,
+        "max": 8.300000011920929,
+        "runs": 9
       }
     }
   }
